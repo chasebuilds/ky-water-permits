@@ -1,0 +1,731 @@
+permit,parameter_code,parameter,months,first_period,latest_period,results
+KY0002658,01094,"Zinc, total recoverable",12,2024-10-31,2025-09-30,12
+KY0022411,00530,"Solids, total suspended",12,2024-10-31,2025-09-30,24
+KY0022411,81011,"Solids, suspended percent removal",12,2024-10-31,2025-09-30,12
+KY0025755,51040,E. coli,12,2024-10-31,2025-09-30,23
+KY0025755,80091,"BOD, carb-5 day, 20 deg C, percent removal",12,2024-10-31,2025-09-30,12
+KY0038571,81011,"Solids, suspended percent removal",12,2024-10-31,2025-09-30,12
+KY0044351,00300,"Oxygen, dissolved [DO]",12,2024-10-31,2025-09-30,12
+KY0044351,51040,E. coli,12,2024-10-31,2025-09-30,23
+KY0047431,80082,"BOD, carbonaceous [5 day, 20 C]",12,2024-10-31,2025-09-30,48
+KY0047431,80091,"BOD, carb-5 day, 20 deg C, percent removal",12,2024-10-31,2025-09-30,12
+KY0054780,51040,E. coli,12,2024-10-31,2025-09-30,23
+KY0074977,51040,E. coli,12,2024-10-31,2025-09-30,22
+KY0079316,00610,"Nitrogen, ammonia total [as N]",12,2024-10-31,2025-09-30,24
+KY0079316,80082,"BOD, carbonaceous [5 day, 20 C]",12,2024-10-31,2025-09-30,47
+KY0079316,80091,"BOD, carb-5 day, 20 deg C, percent removal",12,2024-10-31,2025-09-30,12
+KY0083321,51040,E. coli,12,2024-10-31,2025-09-30,24
+KY0022411,00310,"BOD, 5-day, 20 deg. C",11,2024-10-31,2025-09-30,22
+KY0025909,51040,E. coli,11,2024-10-31,2025-09-30,18
+KY0028100,00610,"Nitrogen, ammonia total [as N]",11,2024-11-30,2025-09-30,22
+KY0028436,80091,"BOD, carb-5 day, 20 deg C, percent removal",11,2024-10-31,2025-09-30,11
+KY0028436,81011,"Solids, suspended percent removal",11,2024-10-31,2025-09-30,11
+KY0038571,80091,"BOD, carb-5 day, 20 deg C, percent removal",11,2024-10-31,2025-08-31,11
+KY0053236,50060,"Chlorine, total residual",11,2024-11-30,2025-09-30,22
+KY0053236,51040,E. coli,11,2024-10-31,2025-09-30,22
+KY0054780,00610,"Nitrogen, ammonia total [as N]",11,2024-10-31,2025-09-30,21
+KY0074969,50060,"Chlorine, total residual",11,2024-10-31,2025-09-30,22
+KY0074977,00610,"Nitrogen, ammonia total [as N]",11,2024-10-31,2025-09-30,20
+KY0074977,80082,"BOD, carbonaceous [5 day, 20 C]",11,2024-10-31,2025-08-31,21
+KY0090719,51040,E. coli,11,2024-10-31,2025-09-30,21
+KY0104540,51040,E. coli,11,2024-10-31,2025-08-31,21
+KY0113336,11123,"Manganese, total recoverable",11,2024-11-30,2025-09-30,21
+KY0023892,00610,"Nitrogen, ammonia total [as N]",10,2024-11-30,2025-09-30,17
+KY0025755,81011,"Solids, suspended percent removal",10,2024-10-31,2025-09-30,10
+KY0028096,81010,"BOD, 5-day, percent removal",10,2024-10-31,2025-07-31,10
+KY0042811,00665,"Phosphorus, total [as P]",10,2024-10-31,2025-09-30,19
+KY0044351,00610,"Nitrogen, ammonia total [as N]",10,2024-10-31,2025-09-30,17
+KY0054780,80082,"BOD, carbonaceous [5 day, 20 C]",10,2024-10-31,2025-07-31,19
+KY0066605,81010,"BOD, 5-day, percent removal",10,2024-10-31,2025-07-31,10
+KY0079049,51040,E. coli,10,2024-11-30,2025-09-30,19
+KY0083089,00530,"Solids, total suspended",10,2024-11-30,2025-08-31,15
+KY0083321,80082,"BOD, carbonaceous [5 day, 20 C]",10,2024-10-31,2025-09-30,16
+KY0088650,00300,"Oxygen, dissolved [DO]",10,2024-10-31,2025-09-30,10
+KYGE40921,11123,"Manganese, total recoverable",10,2024-10-31,2025-09-30,10
+KY0020702,80091,"BOD, carb-5 day, 20 deg C, percent removal",9,2024-12-31,2025-09-30,9
+KY0022411,81010,"BOD, 5-day, percent removal",9,2024-10-31,2025-08-31,9
+KY0026701,00530,"Solids, total suspended",9,2024-10-31,2025-09-30,22
+KY0026921,81011,"Solids, suspended percent removal",9,2024-10-31,2025-09-30,9
+KY0027979,51040,E. coli,9,2025-01-31,2025-09-30,15
+KY0028096,81011,"Solids, suspended percent removal",9,2024-10-31,2025-07-31,9
+KY0028100,80082,"BOD, carbonaceous [5 day, 20 C]",9,2024-11-30,2025-09-30,18
+KY0074969,00300,"Oxygen, dissolved [DO]",9,2024-10-31,2025-09-30,9
+KY0076562,51040,E. coli,9,2024-10-31,2025-09-30,18
+KY0079316,51040,E. coli,9,2024-10-31,2025-08-31,11
+KY0090590,00530,"Solids, total suspended",9,2024-11-30,2025-09-30,18
+KY0098418,00530,"Solids, total suspended",9,2024-11-30,2025-09-30,15
+KY0104540,00665,"Phosphorus, total [as P]",9,2024-10-31,2025-09-30,9
+KY0104540,80082,"BOD, carbonaceous [5 day, 20 C]",9,2024-10-31,2025-06-30,24
+KY0020702,80082,"BOD, carbonaceous [5 day, 20 C]",8,2025-02-28,2025-09-30,25
+KY0021245,51040,E. coli,8,2024-11-30,2025-06-30,16
+KY0026701,81010,"BOD, 5-day, percent removal",8,2024-10-31,2025-09-30,8
+KY0026921,00530,"Solids, total suspended",8,2024-10-31,2025-09-30,16
+KY0054780,00300,"Oxygen, dissolved [DO]",8,2024-10-31,2025-05-31,8
+KY0074969,51040,E. coli,8,2024-10-31,2025-09-30,16
+KY0074977,00300,"Oxygen, dissolved [DO]",8,2024-10-31,2025-05-31,8
+KY0079316,81011,"Solids, suspended percent removal",8,2024-10-31,2025-08-31,8
+KY0088650,50060,"Chlorine, total residual",8,2024-10-31,2025-07-31,16
+KY0088650,51040,E. coli,8,2024-10-31,2025-09-30,16
+KY0089524,01094,"Zinc, total recoverable",8,2024-11-30,2025-09-30,8
+KY0090590,00610,"Nitrogen, ammonia total [as N]",8,2024-10-31,2025-06-30,19
+KY0090719,00530,"Solids, total suspended",8,2024-10-31,2025-09-30,19
+KY0097241,00530,"Solids, total suspended",8,2024-10-31,2025-09-30,11
+KY0100331,00610,"Nitrogen, ammonia total [as N]",8,2024-10-31,2025-09-30,18
+KY0100421,00610,"Nitrogen, ammonia total [as N]",8,2024-10-31,2025-09-30,16
+KY0104540,00530,"Solids, total suspended",8,2024-10-31,2025-06-30,19
+KY0104540,81011,"Solids, suspended percent removal",8,2024-11-30,2025-06-30,8
+KY0113433,00980,"Iron, total recoverable",8,2024-11-30,2025-09-30,10
+KYGE40905,11123,"Manganese, total recoverable",8,2024-10-31,2025-09-30,8
+KY0001431,00310,"BOD, 5-day, 20 deg. C",7,2024-11-30,2025-08-31,8
+KY0020702,00300,"Oxygen, dissolved [DO]",7,2024-11-30,2025-09-30,7
+KY0021067,51040,E. coli,7,2024-11-30,2025-09-30,11
+KY0021571,50060,"Chlorine, total residual",7,2024-10-31,2025-06-30,14
+KY0024287,81011,"Solids, suspended percent removal",7,2024-11-30,2025-07-31,7
+KY0025747,51040,E. coli,7,2024-10-31,2025-09-30,8
+KY0025755,00610,"Nitrogen, ammonia total [as N]",7,2024-10-31,2025-09-30,20
+KY0025828,81010,"BOD, 5-day, percent removal",7,2024-12-31,2025-06-30,7
+KY0026921,00610,"Nitrogen, ammonia total [as N]",7,2024-10-31,2025-09-30,14
+KY0027979,81010,"BOD, 5-day, percent removal",7,2025-01-31,2025-09-30,7
+KY0028371,81011,"Solids, suspended percent removal",7,2024-11-30,2025-08-31,7
+KY0034444,00610,"Nitrogen, ammonia total [as N]",7,2025-02-28,2025-09-30,18
+KY0034444,80082,"BOD, carbonaceous [5 day, 20 C]",7,2024-12-31,2025-08-31,18
+KY0044351,00530,"Solids, total suspended",7,2024-11-30,2025-09-30,12
+KY0079049,80082,"BOD, carbonaceous [5 day, 20 C]",7,2024-11-30,2025-07-31,10
+KY0079316,00300,"Oxygen, dissolved [DO]",7,2024-10-31,2025-08-31,7
+KY0083089,80082,"BOD, carbonaceous [5 day, 20 C]",7,2024-11-30,2025-08-31,11
+KY0083321,00300,"Oxygen, dissolved [DO]",7,2024-10-31,2025-09-30,7
+KY0088650,00610,"Nitrogen, ammonia total [as N]",7,2024-11-30,2025-09-30,14
+KY0090034,00530,"Solids, total suspended",7,2024-10-31,2025-07-31,9
+KY0090590,81011,"Solids, suspended percent removal",7,2024-11-30,2025-09-30,7
+KY0094510,00980,"Iron, total recoverable",7,2024-10-31,2025-07-31,14
+KY0095257,01119,"Copper, total recoverable",7,2025-01-31,2025-09-30,13
+KY0100421,80082,"BOD, carbonaceous [5 day, 20 C]",7,2024-11-30,2025-09-30,12
+KY0104299,00610,"Nitrogen, ammonia total [as N]",7,2025-03-31,2025-09-30,17
+KY0104299,51040,E. coli,7,2024-12-31,2025-07-31,12
+KY0104299,80082,"BOD, carbonaceous [5 day, 20 C]",7,2024-12-31,2025-09-30,18
+KY0104540,00610,"Nitrogen, ammonia total [as N]",7,2024-10-31,2025-08-31,11
+KY0107956,80082,"BOD, carbonaceous [5 day, 20 C]",7,2024-10-31,2025-04-30,20
+KY0113247,00665,"Phosphorus, total [as P]",7,2024-10-31,2025-09-30,13
+KY0113433,00530,"Solids, total suspended",7,2024-11-30,2025-09-30,20
+KYG840061,00545,"Solids, settleable",7,2024-10-31,2025-06-30,8
+KYGE40925,00980,"Iron, total recoverable",7,2024-10-31,2025-07-31,26
+KY0020702,51040,E. coli,6,2024-11-30,2025-07-31,6
+KY0020702,81011,"Solids, suspended percent removal",6,2024-11-30,2025-08-31,6
+KY0021211,00610,"Nitrogen, ammonia total [as N]",6,2025-02-28,2025-08-31,11
+KY0021245,81011,"Solids, suspended percent removal",6,2024-11-30,2025-04-30,6
+KY0021296,00610,"Nitrogen, ammonia total [as N]",6,2025-03-31,2025-09-30,15
+KY0021296,80082,"BOD, carbonaceous [5 day, 20 C]",6,2025-01-31,2025-09-30,14
+KY0022861,51040,E. coli,6,2024-11-30,2025-09-30,10
+KY0025852,80082,"BOD, carbonaceous [5 day, 20 C]",6,2024-11-30,2025-07-31,13
+KY0026701,00310,"BOD, 5-day, 20 deg. C",6,2024-10-31,2025-09-30,11
+KY0026921,80082,"BOD, carbonaceous [5 day, 20 C]",6,2024-10-31,2025-09-30,12
+KY0028436,00300,"Oxygen, dissolved [DO]",6,2025-04-30,2025-09-30,6
+KY0028436,51040,E. coli,6,2024-11-30,2025-09-30,7
+KY0031755,00610,"Nitrogen, ammonia total [as N]",6,2025-02-28,2025-07-31,22
+KY0034126,80082,"BOD, carbonaceous [5 day, 20 C]",6,2025-02-28,2025-08-31,24
+KY0034177,00610,"Nitrogen, ammonia total [as N]",6,2024-12-31,2025-07-31,8
+KY0034444,51040,E. coli,6,2024-11-30,2025-09-30,9
+KY0034444,80091,"BOD, carb-5 day, 20 deg C, percent removal",6,2025-01-31,2025-06-30,6
+KY0034444,81011,"Solids, suspended percent removal",6,2024-12-31,2025-05-31,6
+KY0038571,00300,"Oxygen, dissolved [DO]",6,2024-10-31,2025-09-30,6
+KY0038571,00610,"Nitrogen, ammonia total [as N]",6,2024-10-31,2025-09-30,13
+KY0044351,80082,"BOD, carbonaceous [5 day, 20 C]",6,2024-10-31,2025-07-31,10
+KY0063649,51040,E. coli,6,2024-11-30,2025-07-31,8
+KY0074977,00530,"Solids, total suspended",6,2024-11-30,2025-08-31,12
+KY0079316,00530,"Solids, total suspended",6,2024-12-31,2025-09-30,15
+KY0090034,00610,"Nitrogen, ammonia total [as N]",6,2024-10-31,2025-09-30,11
+KY0090590,00300,"Oxygen, dissolved [DO]",6,2024-10-31,2025-09-30,6
+KY0090590,80082,"BOD, carbonaceous [5 day, 20 C]",6,2024-11-30,2025-05-31,11
+KY0090719,80082,"BOD, carbonaceous [5 day, 20 C]",6,2024-10-31,2025-09-30,10
+KY0094510,11123,"Manganese, total recoverable",6,2024-10-31,2025-03-31,8
+KY0106267,81011,"Solids, suspended percent removal",6,2024-10-31,2025-04-30,6
+KY0107956,80091,"BOD, carb-5 day, 20 deg C, percent removal",6,2024-10-31,2025-04-30,6
+KY0113336,00980,"Iron, total recoverable",6,2025-02-28,2025-08-31,12
+KYGE40925,11123,"Manganese, total recoverable",6,2024-10-31,2025-03-31,16
+KYGE41174,00980,"Iron, total recoverable",6,2024-10-31,2025-03-31,12
+KYGE41174,11123,"Manganese, total recoverable",6,2024-10-31,2025-03-31,12
+KYGE41204,00530,"Solids, total suspended",6,2024-10-31,2025-09-30,17
+KY0000302,01119,"Copper, total recoverable",5,2024-10-31,2025-07-31,8
+KY0000388,00980,"Iron, total recoverable",5,2024-11-30,2025-05-31,8
+KY0021067,00610,"Nitrogen, ammonia total [as N]",5,2024-11-30,2025-07-31,7
+KY0024881,81010,"BOD, 5-day, percent removal",5,2024-10-31,2025-02-28,5
+KY0025925,80082,"BOD, carbonaceous [5 day, 20 C]",5,2024-12-31,2025-09-30,12
+KY0026701,81011,"Solids, suspended percent removal",5,2024-10-31,2025-08-31,5
+KY0027979,00610,"Nitrogen, ammonia total [as N]",5,2025-03-31,2025-09-30,6
+KY0028371,81010,"BOD, 5-day, percent removal",5,2024-10-31,2025-07-31,5
+KY0031755,51040,E. coli,5,2024-12-31,2025-09-30,8
+KY0042854,00610,"Nitrogen, ammonia total [as N]",5,2024-10-31,2025-09-30,8
+KY0053562,00610,"Nitrogen, ammonia total [as N]",5,2024-10-31,2025-09-30,12
+KY0054780,00530,"Solids, total suspended",5,2024-11-30,2025-03-31,9
+KY0054801,00610,"Nitrogen, ammonia total [as N]",5,2024-12-31,2025-09-30,15
+KY0054941,00610,"Nitrogen, ammonia total [as N]",5,2025-01-31,2025-07-31,13
+KY0063649,81011,"Solids, suspended percent removal",5,2024-11-30,2025-05-31,5
+KY0066605,00310,"BOD, 5-day, 20 deg. C",5,2024-10-31,2025-03-31,7
+KY0074969,00610,"Nitrogen, ammonia total [as N]",5,2024-11-30,2025-09-30,9
+KY0083321,00610,"Nitrogen, ammonia total [as N]",5,2024-10-31,2025-09-30,10
+KY0088650,80082,"BOD, carbonaceous [5 day, 20 C]",5,2024-11-30,2025-09-30,8
+KY0092100,00610,"Nitrogen, ammonia total [as N]",5,2024-10-31,2025-03-31,6
+KY0100331,61406,"Toxicity, final conc toxicity units",5,2025-03-31,2025-09-30,5
+KY0100421,00530,"Solids, total suspended",5,2025-02-28,2025-09-30,9
+KY0106267,51040,E. coli,5,2024-10-31,2025-02-28,10
+KY0111112,01113,"Cadmium, total recoverable",5,2024-11-30,2025-03-31,5
+KY0112305,00530,"Solids, total suspended",5,2024-11-30,2025-05-31,5
+KYG640083,50060,"Chlorine, total residual",5,2024-12-31,2025-07-31,10
+KYGE40337,00530,"Solids, total suspended",5,2024-10-31,2025-02-28,10
+KY0000329,01119,"Copper, total recoverable",4,2024-12-31,2025-09-30,8
+KY0001431,61406,"Toxicity, final conc toxicity units",4,2024-12-31,2025-09-30,4
+KY0001643,00530,"Solids, total suspended",4,2024-12-31,2025-09-30,8
+KY0002666,61406,"Toxicity, final conc toxicity units",4,2024-12-31,2025-09-30,4
+KY0021016,81011,"Solids, suspended percent removal",4,2025-05-31,2025-08-31,4
+KY0021024,00310,"BOD, 5-day, 20 deg. C",4,2024-12-31,2025-06-30,10
+KY0021041,51040,E. coli,4,2024-10-31,2025-09-30,5
+KY0021067,81011,"Solids, suspended percent removal",4,2024-12-31,2025-09-30,4
+KY0021229,81011,"Solids, suspended percent removal",4,2024-12-31,2025-07-31,4
+KY0021288,51040,E. coli,4,2025-01-31,2025-09-30,4
+KY0021296,51040,E. coli,4,2025-04-30,2025-08-31,4
+KY0022411,74055,"Coliform, fecal general",4,2024-10-31,2025-08-31,6
+KY0024287,00310,"BOD, 5-day, 20 deg. C",4,2024-10-31,2025-07-31,7
+KY0024287,00530,"Solids, total suspended",4,2024-11-30,2025-06-30,11
+KY0024783,51040,E. coli,4,2024-11-30,2025-08-31,4
+KY0025852,80091,"BOD, carb-5 day, 20 deg C, percent removal",4,2024-11-30,2025-03-31,4
+KY0025852,81011,"Solids, suspended percent removal",4,2024-11-30,2025-06-30,4
+KY0025909,81011,"Solids, suspended percent removal",4,2024-11-30,2025-02-28,4
+KY0026271,00610,"Nitrogen, ammonia total [as N]",4,2024-12-31,2025-09-30,8
+KY0026611,51040,E. coli,4,2024-11-30,2025-09-30,8
+KY0026891,81010,"BOD, 5-day, percent removal",4,2024-11-30,2025-06-30,4
+KY0026913,00530,"Solids, total suspended",4,2024-10-31,2025-05-31,7
+KY0027685,00610,"Nitrogen, ammonia total [as N]",4,2024-10-31,2025-07-31,9
+KY0027685,51040,E. coli,4,2024-10-31,2025-01-31,5
+KY0028100,00300,"Oxygen, dissolved [DO]",4,2025-06-30,2025-09-30,4
+KY0028347,51040,E. coli,4,2024-10-31,2025-09-30,4
+KY0028347,81011,"Solids, suspended percent removal",4,2024-12-31,2025-06-30,4
+KY0031755,81011,"Solids, suspended percent removal",4,2025-01-31,2025-07-31,4
+KY0035467,81011,"Solids, suspended percent removal",4,2024-10-31,2025-06-30,4
+KY0040703,81011,"Solids, suspended percent removal",4,2024-10-31,2025-01-31,4
+KY0043371,00610,"Nitrogen, ammonia total [as N]",4,2024-12-31,2025-09-30,5
+KY0043371,80082,"BOD, carbonaceous [5 day, 20 C]",4,2024-12-31,2025-09-30,8
+KY0060259,81010,"BOD, 5-day, percent removal",4,2025-01-31,2025-09-30,4
+KY0069825,00610,"Nitrogen, ammonia total [as N]",4,2025-02-28,2025-08-31,7
+KY0073733,50060,"Chlorine, total residual",4,2024-12-31,2025-09-30,8
+KY0074951,00300,"Oxygen, dissolved [DO]",4,2024-12-31,2025-09-30,4
+KY0074951,00610,"Nitrogen, ammonia total [as N]",4,2024-12-31,2025-09-30,7
+KY0074951,50060,"Chlorine, total residual",4,2024-12-31,2025-09-30,8
+KY0074951,51040,E. coli,4,2024-12-31,2025-09-30,8
+KY0076562,80082,"BOD, carbonaceous [5 day, 20 C]",4,2024-10-31,2025-05-31,7
+KY0076911,80082,"BOD, carbonaceous [5 day, 20 C]",4,2024-12-31,2025-09-30,7
+KY0078298,00300,"Oxygen, dissolved [DO]",4,2024-12-31,2025-09-30,4
+KY0078298,00610,"Nitrogen, ammonia total [as N]",4,2024-12-31,2025-09-30,7
+KY0078298,50060,"Chlorine, total residual",4,2024-12-31,2025-09-30,8
+KY0078298,51040,E. coli,4,2024-12-31,2025-09-30,8
+KY0079049,00530,"Solids, total suspended",4,2025-02-28,2025-07-31,6
+KY0079049,00610,"Nitrogen, ammonia total [as N]",4,2025-02-28,2025-09-30,7
+KY0079626,00980,"Iron, total recoverable",4,2024-12-31,2025-06-30,6
+KY0081574,00530,"Solids, total suspended",4,2024-10-31,2025-09-30,5
+KY0082732,00610,"Nitrogen, ammonia total [as N]",4,2024-12-31,2025-09-30,7
+KY0084042,00300,"Oxygen, dissolved [DO]",4,2024-12-31,2025-09-30,4
+KY0086967,80082,"BOD, carbonaceous [5 day, 20 C]",4,2025-02-28,2025-09-30,7
+KY0088650,00530,"Solids, total suspended",4,2024-11-30,2025-09-30,7
+KY0090956,80082,"BOD, carbonaceous [5 day, 20 C]",4,2024-10-31,2025-04-30,7
+KY0091707,00980,"Iron, total recoverable",4,2024-11-30,2025-07-31,4
+KY0091839,00530,"Solids, total suspended",4,2024-12-31,2025-09-30,4
+KY0096539,00530,"Solids, total suspended",4,2024-12-31,2025-09-30,8
+KY0097349,01119,"Copper, total recoverable",4,2024-10-31,2025-05-31,4
+KY0100331,00530,"Solids, total suspended",4,2024-10-31,2025-09-30,5
+KY0101851,00530,"Solids, total suspended",4,2025-03-31,2025-06-30,8
+KY0102156,80082,"BOD, carbonaceous [5 day, 20 C]",4,2024-10-31,2025-09-30,7
+KY0104027,80091,"BOD, carb-5 day, 20 deg C, percent removal",4,2024-12-31,2025-04-30,4
+KY0104027,81011,"Solids, suspended percent removal",4,2024-12-31,2025-04-30,4
+KY0104540,80091,"BOD, carb-5 day, 20 deg C, percent removal",4,2025-01-31,2025-05-31,4
+KY0104728,81011,"Solids, suspended percent removal",4,2024-12-31,2025-09-30,4
+KY0106267,00530,"Solids, total suspended",4,2024-10-31,2025-02-28,8
+KY0107051,00530,"Solids, total suspended",4,2024-12-31,2025-07-31,6
+KY0107336,00530,"Solids, total suspended",4,2024-10-31,2025-09-30,6
+KY0107352,00530,"Solids, total suspended",4,2024-10-31,2025-08-31,6
+KY0108260,81011,"Solids, suspended percent removal",4,2024-10-31,2025-08-31,4
+KY0109223,00980,"Iron, total recoverable",4,2024-12-31,2025-07-31,4
+KY0109223,01094,"Zinc, total recoverable",4,2024-12-31,2025-04-30,4
+KY0109771,50060,"Chlorine, total residual",4,2025-06-30,2025-09-30,8
+KY0110060,00530,"Solids, total suspended",4,2024-11-30,2025-05-31,5
+KY0110442,01094,"Zinc, total recoverable",4,2025-04-30,2025-09-30,4
+KY0110591,00530,"Solids, total suspended",4,2024-10-31,2025-03-31,6
+KY0111112,01119,"Copper, total recoverable",4,2024-11-30,2025-02-28,4
+KY0113280,61406,"Toxicity, final conc toxicity units",4,2024-12-31,2025-09-30,4
+KY0113336,00530,"Solids, total suspended",4,2025-02-28,2025-08-31,7
+KY0113336,TT000,"Toxicity, Chronic",4,2024-12-31,2025-09-30,4
+KY0113468,00530,"Solids, total suspended",4,2024-11-30,2025-05-31,5
+KY0113719,00530,"Solids, total suspended",4,2024-12-31,2025-09-30,11
+KY0113760,00610,"Nitrogen, ammonia total [as N]",4,2024-12-31,2025-09-30,8
+KYG640174,00530,"Solids, total suspended",4,2024-10-31,2025-09-30,5
+KYG640182,00530,"Solids, total suspended",4,2025-01-31,2025-08-31,7
+KYGE40195,11123,"Manganese, total recoverable",4,2025-06-30,2025-09-30,6
+KYGE40315,00530,"Solids, total suspended",4,2024-12-31,2025-09-30,10
+KYGE40445,TT000,"Toxicity, Chronic",4,2024-12-31,2025-09-30,9
+KYGE40650,11123,"Manganese, total recoverable",4,2025-06-30,2025-09-30,6
+KYGE40724,11123,"Manganese, total recoverable",4,2025-06-30,2025-09-30,6
+KYGE40921,00980,"Iron, total recoverable",4,2024-12-31,2025-07-31,6
+KY0020010,51040,E. coli,3,2024-11-30,2025-06-30,5
+KY0020133,00610,"Nitrogen, ammonia total [as N]",3,2025-07-31,2025-09-30,9
+KY0020133,51040,E. coli,3,2025-05-31,2025-09-30,4
+KY0020419,00530,"Solids, total suspended",3,2024-11-30,2025-04-30,6
+KY0020702,00610,"Nitrogen, ammonia total [as N]",3,2025-05-31,2025-09-30,7
+KY0020885,80082,"BOD, carbonaceous [5 day, 20 C]",3,2025-05-31,2025-07-31,5
+KY0020974,00665,"Phosphorus, total [as P]",3,2025-01-31,2025-08-31,5
+KY0020982,00610,"Nitrogen, ammonia total [as N]",3,2025-04-30,2025-06-30,8
+KY0020982,81011,"Solids, suspended percent removal",3,2025-01-31,2025-04-30,3
+KY0021024,00530,"Solids, total suspended",3,2024-12-31,2025-06-30,4
+KY0021202,80082,"BOD, carbonaceous [5 day, 20 C]",3,2025-01-31,2025-07-31,6
+KY0021261,51040,E. coli,3,2024-11-30,2025-02-28,3
+KY0021296,80091,"BOD, carb-5 day, 20 deg C, percent removal",3,2025-03-31,2025-06-30,3
+KY0021504,00665,"Phosphorus, total [as P]",3,2025-05-31,2025-08-31,4
+KY0023884,00610,"Nitrogen, ammonia total [as N]",3,2024-12-31,2025-09-30,6
+KY0024546,51040,E. coli,3,2025-03-31,2025-06-30,4
+KY0024783,00722,"Cyanide, free [amenable to chlorination]",3,2025-05-31,2025-08-31,5
+KY0024783,80082,"BOD, carbonaceous [5 day, 20 C]",3,2025-02-28,2025-05-31,5
+KY0024988,00610,"Nitrogen, ammonia total [as N]",3,2025-05-31,2025-07-31,11
+KY0025241,81011,"Solids, suspended percent removal",3,2025-01-31,2025-03-31,3
+KY0025275,00610,"Nitrogen, ammonia total [as N]",3,2024-10-31,2025-08-31,6
+KY0025275,81011,"Solids, suspended percent removal",3,2024-10-31,2025-07-31,3
+KY0025909,00610,"Nitrogen, ammonia total [as N]",3,2025-03-31,2025-09-30,3
+KY0025992,00610,"Nitrogen, ammonia total [as N]",3,2025-03-31,2025-09-30,4
+KY0025992,80082,"BOD, carbonaceous [5 day, 20 C]",3,2024-12-31,2025-06-30,5
+KY0026352,80082,"BOD, carbonaceous [5 day, 20 C]",3,2025-02-28,2025-04-30,5
+KY0026352,81011,"Solids, suspended percent removal",3,2024-10-31,2025-06-30,3
+KY0026549,51040,E. coli,3,2024-11-30,2025-08-31,4
+KY0026549,81011,"Solids, suspended percent removal",3,2024-10-31,2024-12-31,3
+KY0026913,81011,"Solids, suspended percent removal",3,2025-04-30,2025-07-31,3
+KY0026921,00300,"Oxygen, dissolved [DO]",3,2025-07-31,2025-09-30,3
+KY0026921,51040,E. coli,3,2024-10-31,2025-09-30,4
+KY0026921,80091,"BOD, carb-5 day, 20 deg C, percent removal",3,2025-01-31,2025-04-30,3
+KY0027685,81011,"Solids, suspended percent removal",3,2025-01-31,2025-06-30,3
+KY0027979,00310,"BOD, 5-day, 20 deg. C",3,2025-01-31,2025-07-31,9
+KY0027979,61406,"Toxicity, final conc toxicity units",3,2025-03-31,2025-09-30,3
+KY0027979,81011,"Solids, suspended percent removal",3,2025-01-31,2025-06-30,3
+KY0028096,00310,"BOD, 5-day, 20 deg. C",3,2024-10-31,2025-06-30,4
+KY0028100,81011,"Solids, suspended percent removal",3,2024-12-31,2025-07-31,3
+KY0031755,00310,"BOD, 5-day, 20 deg. C",3,2025-04-30,2025-09-30,12
+KY0033774,00300,"Oxygen, dissolved [DO]",3,2024-11-30,2025-09-30,3
+KY0033847,51040,E. coli,3,2025-01-31,2025-05-31,3
+KY0034126,81011,"Solids, suspended percent removal",3,2025-02-28,2025-04-30,3
+KY0034151,00610,"Nitrogen, ammonia total [as N]",3,2024-10-31,2025-09-30,10
+KY0034169,00610,"Nitrogen, ammonia total [as N]",3,2024-10-31,2025-09-30,3
+KY0034169,51040,E. coli,3,2025-03-31,2025-07-31,4
+KY0034801,00610,"Nitrogen, ammonia total [as N]",3,2025-05-31,2025-08-31,5
+KY0040410,51040,E. coli,3,2024-12-31,2025-09-30,6
+KY0041122,00310,"BOD, 5-day, 20 deg. C",3,2025-03-31,2025-09-30,5
+KY0042854,51040,E. coli,3,2024-10-31,2025-03-31,3
+KY0042854,81011,"Solids, suspended percent removal",3,2024-10-31,2025-03-31,3
+KY0043117,00530,"Solids, total suspended",3,2024-11-30,2025-04-30,6
+KY0045390,51040,E. coli,3,2024-11-30,2025-08-31,3
+KY0053236,00530,"Solids, total suspended",3,2024-12-31,2025-09-30,5
+KY0054801,80082,"BOD, carbonaceous [5 day, 20 C]",3,2024-12-31,2025-09-30,4
+KY0063746,80082,"BOD, carbonaceous [5 day, 20 C]",3,2024-11-30,2025-03-31,5
+KY0073091,81011,"Solids, suspended percent removal",3,2024-10-31,2025-03-31,3
+KY0073768,50060,"Chlorine, total residual",3,2024-12-31,2025-09-30,6
+KY0074969,00530,"Solids, total suspended",3,2024-11-30,2025-09-30,4
+KY0074969,80082,"BOD, carbonaceous [5 day, 20 C]",3,2024-11-30,2025-06-30,6
+KY0076058,00610,"Nitrogen, ammonia total [as N]",3,2024-12-31,2025-06-30,6
+KY0076562,00300,"Oxygen, dissolved [DO]",3,2024-10-31,2025-09-30,3
+KY0076562,00610,"Nitrogen, ammonia total [as N]",3,2024-10-31,2025-09-30,6
+KY0077674,00530,"Solids, total suspended",3,2024-10-31,2025-03-31,5
+KY0077674,51040,E. coli,3,2024-11-30,2025-03-31,3
+KY0078182,50060,"Chlorine, total residual",3,2025-01-31,2025-05-31,6
+KY0078956,00310,"BOD, 5-day, 20 deg. C",3,2025-01-31,2025-03-31,7
+KY0078956,00530,"Solids, total suspended",3,2025-01-31,2025-03-31,8
+KY0080659,80082,"BOD, carbonaceous [5 day, 20 C]",3,2024-12-31,2025-06-30,5
+KY0083089,00300,"Oxygen, dissolved [DO]",3,2024-10-31,2025-01-31,3
+KY0083089,51040,E. coli,3,2024-11-30,2025-07-31,5
+KY0083208,00530,"Solids, total suspended",3,2025-01-31,2025-04-30,6
+KY0083577,51040,E. coli,3,2024-12-31,2025-06-30,6
+KY0083615,00610,"Nitrogen, ammonia total [as N]",3,2024-12-31,2025-09-30,6
+KY0084727,00610,"Nitrogen, ammonia total [as N]",3,2025-01-31,2025-06-30,6
+KY0086703,00300,"Oxygen, dissolved [DO]",3,2025-03-31,2025-09-30,3
+KY0086703,50060,"Chlorine, total residual",3,2025-03-31,2025-09-30,6
+KY0086703,51040,E. coli,3,2025-03-31,2025-09-30,6
+KY0088421,51040,E. coli,3,2025-03-31,2025-08-31,3
+KY0088625,00530,"Solids, total suspended",3,2025-03-31,2025-05-31,7
+KY0090034,50060,"Chlorine, total residual",3,2024-12-31,2025-05-31,6
+KY0090352,00610,"Nitrogen, ammonia total [as N]",3,2025-03-31,2025-09-30,6
+KY0090590,80091,"BOD, carb-5 day, 20 deg C, percent removal",3,2025-01-31,2025-03-31,3
+KY0091651,00610,"Nitrogen, ammonia total [as N]",3,2024-12-31,2025-09-30,7
+KY0091651,00980,"Iron, total recoverable",3,2024-12-31,2025-09-30,4
+KY0091731,81010,"BOD, 5-day, percent removal",3,2024-11-30,2025-04-30,3
+KY0092631,51040,E. coli,3,2025-04-30,2025-09-30,5
+KY0093378,00530,"Solids, total suspended",3,2025-03-31,2025-09-30,4
+KY0093491,00610,"Nitrogen, ammonia total [as N]",3,2025-03-31,2025-09-30,6
+KY0096539,00610,"Nitrogen, ammonia total [as N]",3,2024-12-31,2025-09-30,6
+KY0097349,01094,"Zinc, total recoverable",3,2024-10-31,2025-03-31,3
+KY0098043,00530,"Solids, total suspended",3,2024-11-30,2025-02-28,10
+KY0098698,00310,"BOD, 5-day, 20 deg. C",3,2025-02-28,2025-04-30,6
+KY0098698,00530,"Solids, total suspended",3,2025-01-31,2025-04-30,3
+KY0098698,34694,Phenol,3,2025-01-31,2025-04-30,6
+KY0098698,77146,p-Cresol,3,2025-01-31,2025-04-30,6
+KY0098698,77247,"Benzoic acids, total",3,2025-01-31,2025-04-30,3
+KY0098698,77493,.alpha.-Terpineol,3,2025-01-31,2025-04-30,6
+KY0100137,00530,"Solids, total suspended",3,2024-12-31,2025-09-30,5
+KY0100251,81011,"Solids, suspended percent removal",3,2024-12-31,2025-06-30,3
+KY0100404,00610,"Nitrogen, ammonia total [as N]",3,2025-03-31,2025-08-31,5
+KY0100595,00530,"Solids, total suspended",3,2024-12-31,2025-09-30,5
+KY0101583,00530,"Solids, total suspended",3,2025-03-31,2025-09-30,4
+KY0102156,00610,"Nitrogen, ammonia total [as N]",3,2024-10-31,2025-09-30,9
+KY0104299,00530,"Solids, total suspended",3,2024-12-31,2025-09-30,6
+KY0104299,80091,"BOD, carb-5 day, 20 deg C, percent removal",3,2025-03-31,2025-05-31,3
+KY0104728,80091,"BOD, carb-5 day, 20 deg C, percent removal",3,2025-04-30,2025-08-31,3
+KY0105228,00530,"Solids, total suspended",3,2025-04-30,2025-09-30,4
+KY0106267,00610,"Nitrogen, ammonia total [as N]",3,2024-12-31,2025-03-31,5
+KY0106283,51040,E. coli,3,2025-01-31,2025-03-31,3
+KY0106283,80082,"BOD, carbonaceous [5 day, 20 C]",3,2024-10-31,2024-12-31,5
+KY0107051,00610,"Nitrogen, ammonia total [as N]",3,2025-04-30,2025-06-30,6
+KY0107743,01094,"Zinc, total recoverable",3,2024-10-31,2025-03-31,3
+KY0107905,51040,E. coli,3,2024-12-31,2025-05-31,3
+KY0108260,00665,"Phosphorus, total [as P]",3,2024-10-31,2025-08-31,6
+KY0109223,01119,"Copper, total recoverable",3,2025-01-31,2025-04-30,3
+KY0109258,00610,"Nitrogen, ammonia total [as N]",3,2025-04-30,2025-07-31,14
+KY0109771,00530,"Solids, total suspended",3,2025-01-31,2025-05-31,5
+KY0110442,01119,"Copper, total recoverable",3,2025-02-28,2025-09-30,3
+KY0112178,00530,"Solids, total suspended",3,2024-12-31,2025-06-30,16
+KY0112241,50060,"Chlorine, total residual",3,2025-07-31,2025-09-30,6
+KY0112399,51040,E. coli,3,2024-12-31,2025-09-30,6
+KY0113310,00530,"Solids, total suspended",3,2024-11-30,2025-04-30,12
+KY0113590,50060,"Chlorine, total residual",3,2025-06-30,2025-08-31,6
+KY0113611,00980,"Iron, total recoverable",3,2025-04-30,2025-06-30,6
+KY0113611,11123,"Manganese, total recoverable",3,2025-04-30,2025-06-30,5
+KY0113719,00980,"Iron, total recoverable",3,2024-12-31,2025-06-30,6
+KY0113743,00530,"Solids, total suspended",3,2024-12-31,2025-06-30,4
+KY0113751,00530,"Solids, total suspended",3,2024-12-31,2025-06-30,3
+KY0113760,00530,"Solids, total suspended",3,2024-12-31,2025-06-30,4
+KY0113760,80082,"BOD, carbonaceous [5 day, 20 C]",3,2024-12-31,2025-06-30,6
+KY0113808,00610,"Nitrogen, ammonia total [as N]",3,2025-03-31,2025-09-30,5
+KYG840164,00545,"Solids, settleable",3,2024-10-31,2025-03-31,3
+KYG840408,00545,"Solids, settleable",3,2025-04-30,2025-09-30,3
+KYGE40150,11123,"Manganese, total recoverable",3,2025-07-31,2025-09-30,5
+KYGE40198,TT000,"Toxicity, Chronic",3,2024-12-31,2025-09-30,6
+KYGE40315,00980,"Iron, total recoverable",3,2025-02-28,2025-09-30,7
+KYGE40716,TS000,"Toxicity, Acute",3,2025-03-31,2025-09-30,3
+KYGE40869,TT000,"Toxicity, Chronic",3,2024-12-31,2025-09-30,6
+KYGE41033,TT000,"Toxicity, Chronic",3,2024-12-31,2025-09-30,3
+KYGE41056,TT000,"Toxicity, Chronic",3,2024-12-31,2025-09-30,15
+KYGE41121,11123,"Manganese, total recoverable",3,2024-10-31,2025-02-28,5
+KYGE41125,00980,"Iron, total recoverable",3,2024-10-31,2025-09-30,5
+KYGE41129,TT000,"Toxicity, Chronic",3,2024-12-31,2025-09-30,3
+KYGE41161,00980,"Iron, total recoverable",3,2024-11-30,2025-09-30,5
+KYGE41166,00980,"Iron, total recoverable",3,2024-12-31,2025-02-28,5
+KYGE41166,11123,"Manganese, total recoverable",3,2024-12-31,2025-02-28,6
+KYGW40016,11123,"Manganese, total recoverable",3,2024-10-31,2025-02-28,4
+KYR004768,00940,Chloride [as Cl],3,2024-12-31,2025-06-30,3
+KY0000329,00530,"Solids, total suspended",2,2025-06-30,2025-09-30,3
+KY0000329,01094,"Zinc, total recoverable",2,2024-12-31,2025-03-31,2
+KY0001023,00530,"Solids, total suspended",2,2024-12-31,2025-06-30,5
+KY0001309,00610,"Nitrogen, ammonia total [as N]",2,2025-05-31,2025-06-30,2
+KY0002330,00610,"Nitrogen, ammonia total [as N]",2,2025-03-31,2025-06-30,4
+KY0002658,00530,"Solids, total suspended",2,2025-01-31,2025-04-30,4
+KY0020010,80082,"BOD, carbonaceous [5 day, 20 C]",2,2024-12-31,2025-02-28,3
+KY0020893,50050,"Flow, in conduit or thru treatment plant",2,2024-10-31,2024-11-30,2
+KY0020907,51040,E. coli,2,2024-10-31,2025-03-31,2
+KY0020974,81011,"Solids, suspended percent removal",2,2025-01-31,2025-02-28,2
+KY0021024,00610,"Nitrogen, ammonia total [as N]",2,2025-08-31,2025-09-30,4
+KY0021024,51040,E. coli,2,2025-02-28,2025-03-31,3
+KY0021024,81010,"BOD, 5-day, percent removal",2,2025-03-31,2025-05-31,2
+KY0021041,00300,"Oxygen, dissolved [DO]",2,2025-07-31,2025-08-31,2
+KY0021041,00310,"BOD, 5-day, 20 deg. C",2,2024-12-31,2025-07-31,2
+KY0021041,81011,"Solids, suspended percent removal",2,2024-12-31,2025-07-31,2
+KY0021067,00665,"Phosphorus, total [as P]",2,2025-03-31,2025-08-31,2
+KY0021067,61406,"Toxicity, final conc toxicity units",2,2024-12-31,2025-06-30,2
+KY0021067,80082,"BOD, carbonaceous [5 day, 20 C]",2,2025-02-28,2025-03-31,5
+KY0021202,61406,"Toxicity, final conc toxicity units",2,2025-03-31,2025-06-30,2
+KY0021229,00530,"Solids, total suspended",2,2025-01-31,2025-02-28,3
+KY0021245,00300,"Oxygen, dissolved [DO]",2,2024-10-31,2025-06-30,2
+KY0021245,00530,"Solids, total suspended",2,2024-12-31,2025-03-31,5
+KY0021245,80082,"BOD, carbonaceous [5 day, 20 C]",2,2024-12-31,2025-03-31,2
+KY0021288,00530,"Solids, total suspended",2,2025-02-28,2025-05-31,2
+KY0021288,50060,"Chlorine, total residual",2,2024-11-30,2025-05-31,4
+KY0021288,80082,"BOD, carbonaceous [5 day, 20 C]",2,2025-06-30,2025-07-31,3
+KY0021296,50060,"Chlorine, total residual",2,2025-02-28,2025-03-31,4
+KY0021504,74055,"Coliform, fecal general",2,2025-02-28,2025-04-30,3
+KY0021512,51040,E. coli,2,2025-02-28,2025-04-30,2
+KY0022047,50060,"Chlorine, total residual",2,2024-10-31,2024-11-30,4
+KY0023400,00610,"Nitrogen, ammonia total [as N]",2,2024-12-31,2025-03-31,4
+KY0023841,51040,E. coli,2,2025-06-30,2025-07-31,3
+KY0023868,00610,"Nitrogen, ammonia total [as N]",2,2024-10-31,2025-04-30,5
+KY0023868,80082,"BOD, carbonaceous [5 day, 20 C]",2,2024-10-31,2025-01-31,6
+KY0023892,51040,E. coli,2,2024-11-30,2025-03-31,4
+KY0023914,80082,"BOD, carbonaceous [5 day, 20 C]",2,2024-12-31,2025-06-30,3
+KY0023981,00610,"Nitrogen, ammonia total [as N]",2,2025-03-31,2025-09-30,4
+KY0024058,51040,E. coli,2,2025-02-28,2025-07-31,2
+KY0024287,81010,"BOD, 5-day, percent removal",2,2025-06-30,2025-07-31,2
+KY0024295,51040,E. coli,2,2024-11-30,2025-05-31,2
+KY0024309,00610,"Nitrogen, ammonia total [as N]",2,2025-06-30,2025-09-30,8
+KY0024830,00610,"Nitrogen, ammonia total [as N]",2,2025-06-30,2025-09-30,2
+KY0024881,51040,E. coli,2,2024-12-31,2025-02-28,2
+KY0025003,50060,"Chlorine, total residual",2,2025-06-30,2025-09-30,4
+KY0025275,00530,"Solids, total suspended",2,2024-10-31,2025-03-31,2
+KY0025275,80082,"BOD, carbonaceous [5 day, 20 C]",2,2025-01-31,2025-03-31,3
+KY0025755,00300,"Oxygen, dissolved [DO]",2,2025-06-30,2025-08-31,2
+KY0025828,81011,"Solids, suspended percent removal",2,2025-02-28,2025-05-31,2
+KY0025836,51040,E. coli,2,2025-07-31,2025-08-31,4
+KY0025836,81010,"BOD, 5-day, percent removal",2,2025-07-31,2025-08-31,2
+KY0025836,81011,"Solids, suspended percent removal",2,2025-07-31,2025-08-31,2
+KY0025852,00530,"Solids, total suspended",2,2024-11-30,2025-07-31,4
+KY0025852,51040,E. coli,2,2025-05-31,2025-07-31,2
+KY0025909,00530,"Solids, total suspended",2,2025-01-31,2025-02-28,4
+KY0025909,61406,"Toxicity, final conc toxicity units",2,2025-03-31,2025-06-30,2
+KY0025925,00300,"Oxygen, dissolved [DO]",2,2025-08-31,2025-09-30,2
+KY0026131,00310,"BOD, 5-day, 20 deg. C",2,2025-08-31,2025-09-30,3
+KY0026271,80082,"BOD, carbonaceous [5 day, 20 C]",2,2024-12-31,2025-03-31,3
+KY0026352,00610,"Nitrogen, ammonia total [as N]",2,2025-06-30,2025-07-31,3
+KY0026549,00530,"Solids, total suspended",2,2024-12-31,2025-08-31,4
+KY0026701,51040,E. coli,2,2024-12-31,2025-01-31,2
+KY0026751,00610,"Nitrogen, ammonia total [as N]",2,2024-12-31,2025-09-30,3
+KY0026891,00310,"BOD, 5-day, 20 deg. C",2,2024-11-30,2024-12-31,2
+KY0026913,00310,"BOD, 5-day, 20 deg. C",2,2024-10-31,2025-08-31,3
+KY0026913,81010,"BOD, 5-day, percent removal",2,2025-04-30,2025-07-31,2
+KY0027359,51040,E. coli,2,2024-11-30,2025-04-30,3
+KY0027421,51040,E. coli,2,2025-05-31,2025-06-30,4
+KY0027481,00610,"Nitrogen, ammonia total [as N]",2,2025-05-31,2025-08-31,4
+KY0027481,50060,"Chlorine, total residual",2,2025-06-30,2025-09-30,4
+KY0027481,51040,E. coli,2,2024-10-31,2025-05-31,4
+KY0027961,51040,E. coli,2,2025-03-31,2025-05-31,2
+KY0027979,00530,"Solids, total suspended",2,2025-01-31,2025-03-31,3
+KY0028100,61406,"Toxicity, final conc toxicity units",2,2025-03-31,2025-09-30,2
+KY0028347,81010,"BOD, 5-day, percent removal",2,2025-01-31,2025-08-31,2
+KY0028355,81011,"Solids, suspended percent removal",2,2024-11-30,2025-06-30,2
+KY0028371,00310,"BOD, 5-day, 20 deg. C",2,2024-11-30,2025-08-31,4
+KY0028541,00310,"BOD, 5-day, 20 deg. C",2,2024-12-31,2025-03-31,3
+KY0028631,00310,"BOD, 5-day, 20 deg. C",2,2024-12-31,2025-03-31,3
+KY0031755,00530,"Solids, total suspended",2,2025-03-31,2025-04-30,4
+KY0033774,51040,E. coli,2,2025-05-31,2025-06-30,3
+KY0033791,51040,E. coli,2,2025-07-31,2025-09-30,2
+KY0033791,81011,"Solids, suspended percent removal",2,2025-05-31,2025-08-31,2
+KY0034126,00530,"Solids, total suspended",2,2025-03-31,2025-04-30,2
+KY0034126,80091,"BOD, carb-5 day, 20 deg C, percent removal",2,2025-03-31,2025-04-30,2
+KY0034151,00530,"Solids, total suspended",2,2024-10-31,2024-12-31,5
+KY0034151,51040,E. coli,2,2025-01-31,2025-08-31,2
+KY0034177,51040,E. coli,2,2025-07-31,2025-08-31,2
+KY0034801,51040,E. coli,2,2025-01-31,2025-08-31,2
+KY0035467,81010,"BOD, 5-day, percent removal",2,2024-12-31,2025-03-31,2
+KY0036854,51040,E. coli,2,2025-01-31,2025-08-31,2
+KY0038571,00530,"Solids, total suspended",2,2024-11-30,2025-02-28,3
+KY0040126,80082,"BOD, carbonaceous [5 day, 20 C]",2,2025-01-31,2025-02-28,5
+KY0040703,00530,"Solids, total suspended",2,2024-12-31,2025-01-31,2
+KY0041084,50060,"Chlorine, total residual",2,2024-12-31,2025-06-30,4
+KY0041122,00610,"Nitrogen, ammonia total [as N]",2,2025-03-31,2025-06-30,4
+KY0041122,50060,"Chlorine, total residual",2,2025-06-30,2025-09-30,4
+KY0042781,00530,"Solids, total suspended",2,2024-11-30,2025-03-31,3
+KY0042854,00530,"Solids, total suspended",2,2024-10-31,2025-02-28,4
+KY0042854,80091,"BOD, carb-5 day, 20 deg C, percent removal",2,2024-10-31,2025-03-31,2
+KY0043117,01094,"Zinc, total recoverable",2,2024-11-30,2024-12-31,2
+KY0043117,01119,"Copper, total recoverable",2,2024-11-30,2024-12-31,4
+KY0043150,51040,E. coli,2,2025-02-28,2025-06-30,3
+KY0043371,51040,E. coli,2,2024-12-31,2025-06-30,4
+KY0047431,00300,"Oxygen, dissolved [DO]",2,2025-05-31,2025-09-30,2
+KY0047431,00610,"Nitrogen, ammonia total [as N]",2,2024-10-31,2025-07-31,3
+KY0054801,81011,"Solids, suspended percent removal",2,2025-07-31,2025-09-30,2
+KY0054941,81011,"Solids, suspended percent removal",2,2025-02-28,2025-03-31,2
+KY0060259,81011,"Solids, suspended percent removal",2,2025-01-31,2025-03-31,2
+KY0060577,51040,E. coli,2,2024-11-30,2025-05-31,2
+KY0063649,80082,"BOD, carbonaceous [5 day, 20 C]",2,2025-02-28,2025-03-31,5
+KY0065897,81010,"BOD, 5-day, percent removal",2,2025-02-28,2025-06-30,2
+KY0065897,81011,"Solids, suspended percent removal",2,2024-12-31,2025-06-30,2
+KY0066575,00530,"Solids, total suspended",2,2025-08-31,2025-09-30,2
+KY0066575,00610,"Nitrogen, ammonia total [as N]",2,2025-08-31,2025-09-30,8
+KY0066575,80082,"BOD, carbonaceous [5 day, 20 C]",2,2025-08-31,2025-09-30,2
+KY0066575,81011,"Solids, suspended percent removal",2,2024-10-31,2024-11-30,2
+KY0066583,81011,"Solids, suspended percent removal",2,2024-12-31,2025-05-31,2
+KY0066605,51040,E. coli,2,2024-12-31,2025-02-28,2
+KY0072044,50060,"Chlorine, total residual",2,2025-01-31,2025-02-28,2
+KY0072044,81011,"Solids, suspended percent removal",2,2024-12-31,2025-01-31,2
+KY0072974,50060,"Chlorine, total residual",2,2024-10-31,2025-01-31,4
+KY0073091,51040,E. coli,2,2024-11-30,2025-05-31,2
+KY0073733,00300,"Oxygen, dissolved [DO]",2,2024-12-31,2025-09-30,2
+KY0073849,51040,E. coli,2,2025-06-30,2025-09-30,4
+KY0073849,80082,"BOD, carbonaceous [5 day, 20 C]",2,2025-06-30,2025-09-30,4
+KY0074659,00530,"Solids, total suspended",2,2025-03-31,2025-06-30,6
+KY0074659,00556,Oil & Grease,2,2024-12-31,2025-03-31,4
+KY0074896,00300,"Oxygen, dissolved [DO]",2,2025-06-30,2025-09-30,2
+KY0074896,50060,"Chlorine, total residual",2,2025-06-30,2025-09-30,4
+KY0075418,00610,"Nitrogen, ammonia total [as N]",2,2024-12-31,2025-06-30,4
+KY0075914,00610,"Nitrogen, ammonia total [as N]",2,2024-12-31,2025-03-31,4
+KY0076058,00300,"Oxygen, dissolved [DO]",2,2024-12-31,2025-03-31,2
+KY0076058,51040,E. coli,2,2024-12-31,2025-03-31,4
+KY0076058,80082,"BOD, carbonaceous [5 day, 20 C]",2,2024-12-31,2025-03-31,4
+KY0076295,50060,"Chlorine, total residual",2,2025-03-31,2025-09-30,4
+KY0076295,51040,E. coli,2,2025-03-31,2025-09-30,4
+KY0076597,51040,E. coli,2,2025-07-31,2025-08-31,3
+KY0077119,00300,"Oxygen, dissolved [DO]",2,2025-06-30,2025-09-30,2
+KY0077119,00610,"Nitrogen, ammonia total [as N]",2,2025-03-31,2025-09-30,4
+KY0077208,00610,"Nitrogen, ammonia total [as N]",2,2024-12-31,2025-09-30,4
+KY0077208,80082,"BOD, carbonaceous [5 day, 20 C]",2,2024-12-31,2025-09-30,3
+KY0077976,00609,"Ammonia nitrogen, total, [as N] 30 day",2,2025-06-30,2025-09-30,2
+KY0078026,00610,"Nitrogen, ammonia total [as N]",2,2025-05-31,2025-06-30,3
+KY0078191,51040,E. coli,2,2025-01-31,2025-02-28,4
+KY0079049,61406,"Toxicity, final conc toxicity units",2,2024-12-31,2025-09-30,2
+KY0079448,50060,"Chlorine, total residual",2,2024-12-31,2025-06-30,4
+KY0079626,00530,"Solids, total suspended",2,2024-12-31,2025-03-31,3
+KY0082091,00610,"Nitrogen, ammonia total [as N]",2,2025-03-31,2025-09-30,4
+KY0082732,00530,"Solids, total suspended",2,2024-12-31,2025-06-30,4
+KY0083089,00610,"Nitrogen, ammonia total [as N]",2,2025-07-31,2025-08-31,4
+KY0083089,50060,"Chlorine, total residual",2,2025-02-28,2025-04-30,4
+KY0083208,00310,"BOD, 5-day, 20 deg. C",2,2025-01-31,2025-03-31,2
+KY0083321,00530,"Solids, total suspended",2,2025-01-31,2025-09-30,2
+KY0083615,00300,"Oxygen, dissolved [DO]",2,2025-06-30,2025-09-30,2
+KY0083615,50060,"Chlorine, total residual",2,2024-12-31,2025-09-30,4
+KY0083674,80082,"BOD, carbonaceous [5 day, 20 C]",2,2024-12-31,2025-09-30,2
+KY0083895,00610,"Nitrogen, ammonia total [as N]",2,2025-03-31,2025-09-30,3
+KY0086550,00310,"BOD, 5-day, 20 deg. C",2,2025-03-31,2025-06-30,2
+KY0086657,00530,"Solids, total suspended",2,2025-04-30,2025-08-31,2
+KY0086703,80082,"BOD, carbonaceous [5 day, 20 C]",2,2024-12-31,2025-06-30,3
+KY0086916,00530,"Solids, total suspended",2,2024-12-31,2025-03-31,3
+KY0086916,51040,E. coli,2,2024-12-31,2025-03-31,4
+KY0086916,80082,"BOD, carbonaceous [5 day, 20 C]",2,2024-12-31,2025-03-31,4
+KY0086932,00530,"Solids, total suspended",2,2024-12-31,2025-03-31,4
+KY0086932,00610,"Nitrogen, ammonia total [as N]",2,2024-12-31,2025-03-31,4
+KY0086932,51040,E. coli,2,2024-12-31,2025-03-31,4
+KY0086932,80082,"BOD, carbonaceous [5 day, 20 C]",2,2024-12-31,2025-03-31,4
+KY0087017,00300,"Oxygen, dissolved [DO]",2,2024-12-31,2025-03-31,2
+KY0087271,00530,"Solids, total suspended",2,2025-03-31,2025-07-31,2
+KY0088625,51040,E. coli,2,2025-02-28,2025-09-30,2
+KY0088625,81011,"Solids, suspended percent removal",2,2025-03-31,2025-04-30,2
+KY0089656,00530,"Solids, total suspended",2,2024-12-31,2025-03-31,3
+KY0089826,00530,"Solids, total suspended",2,2024-12-31,2025-03-31,2
+KY0090328,51040,E. coli,2,2025-06-30,2025-09-30,3
+KY0090352,51040,E. coli,2,2025-03-31,2025-06-30,3
+KY0090387,00530,"Solids, total suspended",2,2025-01-31,2025-05-31,3
+KY0090719,00300,"Oxygen, dissolved [DO]",2,2025-06-30,2025-09-30,2
+KY0090719,00610,"Nitrogen, ammonia total [as N]",2,2024-10-31,2025-09-30,7
+KY0090719,81011,"Solids, suspended percent removal",2,2024-10-31,2025-08-31,2
+KY0090956,51040,E. coli,2,2024-10-31,2025-02-28,4
+KY0091634,80082,"BOD, carbonaceous [5 day, 20 C]",2,2025-03-31,2025-07-31,4
+KY0091839,00980,"Iron, total recoverable",2,2024-12-31,2025-03-31,2
+KY0092100,00300,"Oxygen, dissolved [DO]",2,2025-02-28,2025-04-30,2
+KY0092100,80082,"BOD, carbonaceous [5 day, 20 C]",2,2025-02-28,2025-04-30,4
+KY0092185,00530,"Solids, total suspended",2,2024-12-31,2025-06-30,4
+KY0092436,00300,"Oxygen, dissolved [DO]",2,2025-06-30,2025-09-30,2
+KY0092436,50060,"Chlorine, total residual",2,2025-02-28,2025-08-31,3
+KY0092436,80082,"BOD, carbonaceous [5 day, 20 C]",2,2025-04-30,2025-05-31,5
+KY0093378,00610,"Nitrogen, ammonia total [as N]",2,2025-03-31,2025-09-30,4
+KY0093378,50060,"Chlorine, total residual",2,2024-12-31,2025-03-31,4
+KY0093386,00530,"Solids, total suspended",2,2024-12-31,2025-03-31,4
+KY0093386,00610,"Nitrogen, ammonia total [as N]",2,2024-12-31,2025-03-31,4
+KY0093637,00610,"Nitrogen, ammonia total [as N]",2,2024-12-31,2025-03-31,3
+KY0094056,00530,"Solids, total suspended",2,2025-02-28,2025-04-30,2
+KY0094056,51040,E. coli,2,2025-02-28,2025-04-30,3
+KY0094307,00610,"Nitrogen, ammonia total [as N]",2,2025-03-31,2025-07-31,4
+KY0094307,80082,"BOD, carbonaceous [5 day, 20 C]",2,2024-10-31,2025-07-31,3
+KY0094421,00530,"Solids, total suspended",2,2024-12-31,2025-03-31,3
+KY0094447,50060,"Chlorine, total residual",2,2025-02-28,2025-07-31,3
+KY0094552,00530,"Solids, total suspended",2,2024-11-30,2024-12-31,2
+KY0094749,00530,"Solids, total suspended",2,2025-03-31,2025-06-30,3
+KY0095257,51040,E. coli,2,2025-04-30,2025-05-31,2
+KY0096342,00300,"Oxygen, dissolved [DO]",2,2024-10-31,2025-09-30,2
+KY0096342,80082,"BOD, carbonaceous [5 day, 20 C]",2,2024-10-31,2025-09-30,4
+KY0096539,51040,E. coli,2,2025-03-31,2025-09-30,3
+KY0096865,00530,"Solids, total suspended",2,2024-12-31,2025-01-31,2
+KY0096881,51040,E. coli,2,2024-12-31,2025-02-28,2
+KY0097179,00530,"Solids, total suspended",2,2025-02-28,2025-04-30,4
+KY0097241,00556,Oil & Grease,2,2025-01-31,2025-03-31,2
+KY0097578,00556,Oil & Grease,2,2024-12-31,2025-09-30,6
+KY0097837,61406,"Toxicity, final conc toxicity units",2,2025-06-30,2025-09-30,2
+KY0098027,81011,"Solids, suspended percent removal",2,2024-12-31,2025-09-30,2
+KY0098141,00530,"Solids, total suspended",2,2025-03-31,2025-09-30,3
+KY0098698,00610,"Nitrogen, ammonia total [as N]",2,2025-03-31,2025-04-30,5
+KY0099414,00530,"Solids, total suspended",2,2025-03-31,2025-06-30,3
+KY0099694,01119,"Copper, total recoverable",2,2025-03-31,2025-09-30,2
+KY0100137,51040,E. coli,2,2024-12-31,2025-09-30,2
+KY0100251,00530,"Solids, total suspended",2,2025-04-30,2025-06-30,2
+KY0100251,51040,E. coli,2,2024-12-31,2025-02-28,4
+KY0100421,51040,E. coli,2,2025-02-28,2025-04-30,4
+KY0100595,80082,"BOD, carbonaceous [5 day, 20 C]",2,2024-12-31,2025-03-31,4
+KY0101044,00530,"Solids, total suspended",2,2025-03-31,2025-09-30,3
+KY0101109,00530,"Solids, total suspended",2,2025-07-31,2025-09-30,3
+KY0102385,00940,Chloride [as Cl],2,2025-04-30,2025-05-31,4
+KY0102938,51040,E. coli,2,2024-12-31,2025-01-31,4
+KY0102971,80082,"BOD, carbonaceous [5 day, 20 C]",2,2025-02-28,2025-03-31,3
+KY0103578,00610,"Nitrogen, ammonia total [as N]",2,2024-12-31,2025-01-31,2
+KY0103578,51040,E. coli,2,2024-12-31,2025-01-31,2
+KY0104027,00610,"Nitrogen, ammonia total [as N]",2,2024-12-31,2025-01-31,3
+KY0104299,81011,"Solids, suspended percent removal",2,2024-12-31,2025-03-31,2
+KY0104400,61406,"Toxicity, final conc toxicity units",2,2025-06-30,2025-09-30,2
+KY0104574,00530,"Solids, total suspended",2,2025-04-30,2025-05-31,2
+KY0104574,00980,"Iron, total recoverable",2,2025-04-30,2025-05-31,2
+KY0105228,00610,"Nitrogen, ammonia total [as N]",2,2025-05-31,2025-07-31,4
+KY0105325,00610,"Nitrogen, ammonia total [as N]",2,2024-12-31,2025-03-31,2
+KY0106143,51040,E. coli,2,2024-12-31,2025-01-31,2
+KY0106283,80091,"BOD, carb-5 day, 20 deg C, percent removal",2,2024-10-31,2024-11-30,2
+KY0106305,00530,"Solids, total suspended",2,2025-01-31,2025-02-28,4
+KY0106500,00530,"Solids, total suspended",2,2024-12-31,2025-09-30,3
+KY0106755,50060,"Chlorine, total residual",2,2024-12-31,2025-06-30,4
+KY0107336,00556,Oil & Grease,2,2024-10-31,2024-12-31,4
+KY0107743,00530,"Solids, total suspended",2,2025-03-31,2025-05-31,3
+KY0107948,80082,"BOD, carbonaceous [5 day, 20 C]",2,2025-05-31,2025-08-31,4
+KY0107956,81011,"Solids, suspended percent removal",2,2024-12-31,2025-02-28,2
+KY0109690,50060,"Chlorine, total residual",2,2025-07-31,2025-09-30,4
+KY0109851,00556,Oil & Grease,2,2025-03-31,2025-06-30,4
+KY0110540,00530,"Solids, total suspended",2,2024-11-30,2025-05-31,8
+KY0110540,00980,"Iron, total recoverable",2,2024-11-30,2025-05-31,5
+KY0111708,00530,"Solids, total suspended",2,2024-11-30,2024-12-31,4
+KY0112160,01119,"Copper, total recoverable",2,2024-12-31,2025-06-30,4
+KY0112500,00610,"Nitrogen, ammonia total [as N]",2,2025-04-30,2025-07-31,3
+KY0112623,00530,"Solids, total suspended",2,2024-10-31,2024-11-30,4
+KY0112755,51040,E. coli,2,2025-05-31,2025-06-30,4
+KY0113018,00530,"Solids, total suspended",2,2025-03-31,2025-08-31,2
+KY0113069,51040,E. coli,2,2025-03-31,2025-09-30,4
+KY0113239,00530,"Solids, total suspended",2,2025-01-31,2025-04-30,2
+KY0113247,51040,E. coli,2,2024-11-30,2025-01-31,2
+KY0113271,00556,Oil & Grease,2,2025-03-31,2025-09-30,2
+KY0113271,01119,"Copper, total recoverable",2,2025-03-31,2025-09-30,2
+KY0113581,TT000,"Toxicity, Chronic",2,2025-06-30,2025-09-30,6
+KY0113638,TT000,"Toxicity, Chronic",2,2025-06-30,2025-09-30,6
+KY0113701,50060,"Chlorine, total residual",2,2025-06-30,2025-07-31,4
+KY0113719,01119,"Copper, total recoverable",2,2024-12-31,2025-09-30,4
+KY0113751,00556,Oil & Grease,2,2025-06-30,2025-09-30,2
+KY0113751,01094,"Zinc, total recoverable",2,2024-12-31,2025-06-30,2
+KY0113760,51040,E. coli,2,2024-12-31,2025-03-31,4
+KY0113972,00530,"Solids, total suspended",2,2025-02-28,2025-03-31,2
+KYG110013,00556,Oil & Grease,2,2024-12-31,2025-06-30,3
+KYG110212,00556,Oil & Grease,2,2025-03-31,2025-06-30,4
+KYG640028,50060,"Chlorine, total residual",2,2025-04-30,2025-05-31,4
+KYG640062,00530,"Solids, total suspended",2,2024-10-31,2025-08-31,2
+KYG640095,00530,"Solids, total suspended",2,2025-05-31,2025-07-31,4
+KYG640163,50060,"Chlorine, total residual",2,2024-10-31,2025-05-31,4
+KYG840006,00530,"Solids, total suspended",2,2024-12-31,2025-01-31,4
+KYG840010,00545,"Solids, settleable",2,2025-04-30,2025-06-30,2
+KYG840324,00545,"Solids, settleable",2,2024-12-31,2025-06-30,2
+KYGE40198,00980,"Iron, total recoverable",2,2024-12-31,2025-09-30,5
+KYGE40335,TT000,"Toxicity, Chronic",2,2025-03-31,2025-06-30,2
+KYGE40337,00980,"Iron, total recoverable",2,2024-11-30,2024-12-31,4
+KYGE40377,TT000,"Toxicity, Chronic",2,2024-12-31,2025-06-30,2
+KYGE40383,TT000,"Toxicity, Chronic",2,2024-12-31,2025-03-31,2
+KYGE40405,TT000,"Toxicity, Chronic",2,2024-12-31,2025-09-30,4
+KYGE40417,00980,"Iron, total recoverable",2,2025-01-31,2025-02-28,4
+KYGE40442,TT000,"Toxicity, Chronic",2,2025-03-31,2025-09-30,2
+KYGE40539,TT000,"Toxicity, Chronic",2,2024-12-31,2025-03-31,4
+KYGE40631,00530,"Solids, total suspended",2,2024-12-31,2025-02-28,16
+KYGE40631,00980,"Iron, total recoverable",2,2024-12-31,2025-02-28,16
+KYGE40633,TT000,"Toxicity, Chronic",2,2024-12-31,2025-03-31,2
+KYGE40921,00530,"Solids, total suspended",2,2024-12-31,2025-07-31,4
+KYGE40925,TS000,"Toxicity, Acute",2,2025-03-31,2025-09-30,3
+KYGE40967,TT000,"Toxicity, Chronic",2,2024-12-31,2025-06-30,2
+KYGE40992,TT000,"Toxicity, Chronic",2,2024-12-31,2025-03-31,7
+KYGE41081,TT000,"Toxicity, Chronic",2,2024-12-31,2025-03-31,2
+KYGE41121,TT000,"Toxicity, Chronic",2,2024-12-31,2025-03-31,7
+KYGE41142,TT000,"Toxicity, Chronic",2,2024-12-31,2025-09-30,3
+KYGE41174,TT000,"Toxicity, Chronic",2,2024-12-31,2025-03-31,2
+KYGE41184,00530,"Solids, total suspended",2,2025-01-31,2025-02-28,4
+KYGE41189,11123,"Manganese, total recoverable",2,2024-10-31,2025-09-30,4
+KYGE41214,TT000,"Toxicity, Chronic",2,2025-06-30,2025-09-30,2
+KYGW40005,TS000,"Toxicity, Acute",2,2024-12-31,2025-03-31,2
+KYGW40013,00980,"Iron, total recoverable",2,2025-02-28,2025-04-30,4
+KYGW40025,11123,"Manganese, total recoverable",2,2025-01-31,2025-03-31,3
+KYGW40032,00530,"Solids, total suspended",2,2024-10-31,2025-07-31,2
+KYGW40032,00980,"Iron, total recoverable",2,2025-01-31,2025-03-31,4
+KYGW40042,11123,"Manganese, total recoverable",2,2025-02-28,2025-05-31,4
+KYGW40070,11123,"Manganese, total recoverable",2,2025-03-31,2025-04-30,2
+KYR003430,01094,"Zinc, total recoverable",2,2024-12-31,2025-03-31,2
+KYR004623,00940,Chloride [as Cl],2,2024-12-31,2025-09-30,2
+KYR004656,00940,Chloride [as Cl],2,2024-12-31,2025-03-31,2
+KYR004665,00940,Chloride [as Cl],2,2025-03-31,2025-06-30,2
+KYR004666,00940,Chloride [as Cl],2,2025-03-31,2025-06-30,3
+KYR004668,00940,Chloride [as Cl],2,2024-12-31,2025-03-31,3
+KYR004676,00940,Chloride [as Cl],2,2024-12-31,2025-03-31,4
+KYR004732,00940,Chloride [as Cl],2,2025-03-31,2025-06-30,2
+KYR004749,00940,Chloride [as Cl],2,2025-03-31,2025-06-30,2
+KYR004772,00940,Chloride [as Cl],2,2025-03-31,2025-06-30,2
